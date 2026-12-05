@@ -1,10 +1,12 @@
 # YROP
 
+![YROP — Your files, one workspace](art/workspace.svg)
+
 **Your files, one workspace.**
 
 A native Android workspace to read, edit, create, and play. Start in Browse or Recent, open a local file, and pick up where you left off. No account, ads, cloud dependency, or AI features in this build.
 
-[Releases](https://github.com/Krishn4w/YROP/releases) · [Report a bug](https://github.com/Krishn4w/YROP/issues)
+[Releases](https://github.com/Krishn4w/YROP/releases) · [Feature guide](docs/FEATURES.md) · [Report a bug](https://github.com/Krishn4w/YROP/issues)
 
 ## What you can do
 
