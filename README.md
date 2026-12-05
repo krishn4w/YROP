@@ -1,67 +1,108 @@
 <div align="center">
-  <img src="art/yrop-logo-small.png" width="88" alt="YROP original deck logo" />
-  <br/>
-  <img src="art/workspace.svg" width="100%" alt="YROP — Your files. Your workspace." />
-  <p><strong>Native Android. Offline-first. Made for your everyday files.</strong></p>
-  <p><a href="https://github.com/Krishn4w/YROP/releases">Releases</a> &nbsp;·&nbsp; <a href="#workspace">Workspace</a> &nbsp;·&nbsp; <a href="#on-device">Screenshots</a> &nbsp;·&nbsp; <a href="docs/FEATURES.md">Documentation</a></p>
-  <p><code>Android 10+</code> &nbsp; <code>Java</code> &nbsp; <code>v1.0.0-rc1</code></p>
+<img src="art/yrop-logo-small.png" width="88" alt="YROP logo" />
+<img src="art/workspace.svg" width="100%" alt="YROP — Your files. Your workspace." />
+<p><strong>Native Android · Offline-first · Android 10+</strong></p>
+<p><a href="#feature-showcase">Explore features</a> · <a href="docs/FEATURES.md">Documentation</a> · <a href="https://github.com/Krishn4w/YROP/releases">Releases</a></p>
 </div>
 
-## One app. Your everyday workspace.
+YROP brings creative tools, documents, media and file management into a single local Android workspace. Black-and-white controls leave color to your actual work.
 
-YROP brings a local file browser, photo studio, PDF reader, office viewers, drawing tools and a media player into one native Android app. The interface is intentionally monochrome: color belongs to your work, not the chrome.
+## Feature showcase
 
-## On device
+### 01 / Workspace and file browser
+<img src="art/screenshots/home-preview.webp" width="220" align="right" alt="Actual home dashboard"/>
 
-<div align="center">
-<table>
-<tr>
-<td align="center" width="50%"><img src="art/screenshots/home-preview.webp" width="176" alt="YROP home dashboard on an Android phone" /><br/><strong>Workspace</strong><br/>Open, browse and create</td>
-<td align="center" width="50%"><img src="art/screenshots/drawing-preview.webp" width="176" alt="YROP drawing canvas on an Android phone" /><br/><strong>Drawing</strong><br/>A focused canvas and ink palette</td>
-</tr>
-</table>
-<sub>Owner-supplied screenshots from the Android release candidate, resized for the README.</sub>
-</div>
+- Browse and Recent views, favorite files and sorting.
+- Search tools and files within the current folder.
+- Open local files, choose storage access, and launch every workspace from the dashboard.
+- Dedicated Quick Notes shortcut and settings.
 
-## Workspace
+<br clear="right"/>
 
-| **Create & edit** | **Read & organize** |
-| :--- | :--- |
-| **Photo editor** — crop, adjust, filter, layers, lasso and stickers | **PDF reader** — continuous pages, bookmarks, pen and highlighter |
-| **Documents** — local drafts, formatting, DOCX and PDF export | **Spreadsheets** — saved values, worksheets and supported charts |
-| **Drawing** — freehand ink, shapes, diagrams, PNG and SVG export | **Slides** — PPTX preview and presentation mode |
-| **Collage** — layouts, photo slots and frame controls | **Video player** — local playback, speed and fullscreen |
-| **Quick Notes** — write, search and export notes locally | **Files** — browse, search the current folder, favorites and recent files |
-| **Quick Tools** — image resize and document conversions | **Privacy** — choose a folder or grant optional shared-storage access |
+### 02 / Photo studio
+- **Crop:** free edit, aspect ratio, straighten, horizontal and vertical distortion, exact size, rotate and flip.
+- **Adjust:** exposure, brightness, contrast, lightness, highlights, shadows, white and black points, saturation, vibrance, warmth and tint.
+- **Details:** fade, grain, noise, vignette and curves.
+- **Filters:** live crop-aware previews, favorite effects, popular, film and classic presets.
+- **Watermark:** custom text, credit, date, score, team and frame templates.
+- **Markup:** pen, lasso, mosaic, eraser, shapes, text, signature and layers.
+- **Stickers:** reusable transparent cutouts, thumbnail gallery and lasso creation.
+- Undo, redo, compare, reset and save a separate copy.
 
-Read the [complete feature and limitations guide](docs/FEATURES.md) for details on supported formats and exports.
+### 03 / PDF reader and annotation
+
+<table><tr><td align="center"><img src="art/screenshots/pdf-navigation.webp" width="220" alt="PDF navigation controls"/><br/>Page navigation</td><td align="center"><img src="art/screenshots/pen-style.webp" width="220" alt="Pen color width and opacity dialog"/><br/>Pen customization</td></tr></table>
+
+<img src="art/screenshots/pdf-ink.webp" width="300" alt="PDF annotation toolbar"/>
+
+- Continuous page rendering, zoom, page picker, bookmarks and original sharing.
+- Pen, highlighter, eraser, undo/redo and mark visibility.
+- Named ink colors, width and opacity with live stroke preview.
+- Export original or annotated copy; extract selected pages or create a smaller image-based PDF.
+
+### 04 / Documents
+- DOCX formatting preview and plain-text fallback.
+- New drafts, editable copies, font, size, bold, italic, underline and alignment.
+- Save and export DOCX or PDF without modifying the source.
+
+### 05 / Spreadsheets
+- Worksheet navigation, Go to cell, range inspection and saved values/formulas.
+- Saved styling, merged ranges, supported charts and values-only fallback.
+- Copy values and share the original. Workbook viewing is read-only, without formula recalculation.
+
+### 06 / Slides
+- Native PPTX preview, previous/next, swipe, slide thumbnails and presentation mode.
+- Text fallback and original file sharing.
+
+### 07 / Video player
+<img src="art/screenshots/video-controls.webp" width="300" alt="Actual video transport controls"/>
+
+- Local video playback, resume, timeline seeking and double-tap gestures.
+- Captions and audio tracks where supported; speed, framing and fullscreen.
+- Control lock, time jump, A–B loop and sleep timer.
+
+### 08 / Drawing and diagrams
+<img src="art/screenshots/drawing-preview.webp" width="220" align="right" alt="Actual drawing workspace"/>
+
+- Freehand ink, shapes and diagram tools.
+- Named color swatches, stroke width and object/canvas options.
+- Undo/redo, local drafts and PNG/SVG export.
+
+<br clear="right"/>
+
+### 09 / Collage
+- Visual layout chooser, photo slots, add/replace/reorder and swap.
+- Frame controls, individual fit/fill adjustments and PNG export.
+
+### 10 / Quick Tools
+- Resize images, extract PDF pages and create smaller PDF copies.
+- Convert Word to PDF and PDF to Word.
+- New document and Quick Notes shortcuts.
+
+### 11 / Quick Notes
+- Create, edit, search and preview local notes.
+- Autosave, explicit save, TXT export and confirmed deletion.
+
+<sub>Images are cropped or resized from owner-supplied device screenshots. Personal document and video content is excluded where possible. Sections without screenshots are documented from the release kit, not fabricated previews.</sub>
 
 ## Android release
 
 | | |
-| :--- | :--- |
-| Release candidate | `1.0.0-rc1` |
-| Minimum Android | Android 10 (API 29) |
-| Application ID | `com.krishn4w.yrop` |
-| Testing | Owner-confirmed physical-device smoke test |
-| Availability | Signed APK upload pending |
+|---|---|
+| Version | 1.0.0-rc1 |
+| Android | 10+ (API 29) |
+| Package | `com.krishn4w.yrop` |
+| Testing | Owner-confirmed physical-device test |
+| Availability | Signed APK and complete source upload pending |
 
-**[View GitHub Releases](https://github.com/Krishn4w/YROP/releases)**
+[View releases](https://github.com/Krishn4w/YROP/releases). The signed APK and checksum will appear there when published.
 
-The APK and matching SHA-256 file will be available under release assets after publication. The GitHub-generated source archive is not an Android installer. The complete Android source tree is also awaiting upload.
+## Local by design
 
-## Built around local files
-
-No account required for the included tools. No AI dependency. Opening a file does not change the original; exporting writes to a chosen destination. Office previews are not full-fidelity Office editors, spreadsheet recalculation is not included, and annotated PDF exports are image-based.
+No AI dependency or account required for included tools. Office previews are not full-fidelity Office editors; spreadsheet values are not recalculated. Annotated PDF exports are image-based. See the [complete feature and limitations guide](docs/FEATURES.md).
 
 ## Developer
 
 **Yash Raj · [@Krishn4w](https://github.com/Krishn4w)**
 
-Built for the idea that reading, editing, creating and organizing files on a phone should feel like one continuous workflow.
-
-Found an issue? [Report it here](https://github.com/Krishn4w/YROP/issues) with your Android version, file format and reproduction steps. Please use sample files without personal information.
-
----
-
-<div align="center"><sub>YROP · Native Android workspace by Krishn4w</sub></div>
+[Report an issue](https://github.com/Krishn4w/YROP/issues) with Android version, format and reproduction steps using non-personal sample files.
