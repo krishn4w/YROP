@@ -1,18 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="288" viewBox="0 0 1040 288" role="img" aria-labelledby="yrop-title yrop-desc">
-<title id="yrop-title">YROP • Your files, one workspace</title>
-<desc id="yrop-desc">Black banner with a white vector illustration of documents, a brush, and a play button.</desc>
-<rect width="1040" height="288" rx="22" fill="#000"/>
-<rect x="3" y="3" width="1034" height="282" rx="20" fill="none" stroke="#fff" stroke-width="2"/>
-<g fill="#fff" font-family="Segoe UI,system-ui,sans-serif">
-<text x="68" y="120" font-size="76" font-weight="750" letter-spacing="12">YROP</text>
-<text x="72" y="169" font-size="25" font-weight="550">Your files, one workspace.</text>
-<text x="72" y="213" font-size="18">Read • edit • draw • play • take notes</text>
-</g>
-<g stroke="#fff" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round">
-<rect x="682" y="63" width="146" height="165" rx="21"/>
-<path d="M716 102h75m-75 28h75m-75 28h54m-54 28h74"/>
-<rect x="839" y="104" width="127" height="94" rx="18" fill="#000"/>
-<path d="M895 130l27 20-27 20z" fill="#fff"/>
-<path d="M627 159l32-52m-33 54c-15 0-23 9-26 27 20 1 31-8 27-27z"/>
-</g>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
+<title id="title">YROP — Your files. Your workspace.</title><desc id="desc">Monochrome product banner with line illustrations of photo, PDF, notes and video tools.</desc>
+<defs><pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" stroke="#242424" stroke-width="1" fill="none"/></pattern><linearGradient id="shade"><stop stop-color="#0b0b0b"/><stop offset="1" stop-color="#181818"/></linearGradient></defs>
+<rect width="1200" height="320" rx="22" fill="#050505"/><rect x="1" y="1" width="1198" height="318" rx="21" fill="none" stroke="#555"/>
+<rect x="710" y="24" width="466" height="272" rx="18" fill="url(#grid)"/>
+<g font-family="system-ui, sans-serif" fill="#fff"><text x="54" y="55" font-size="16" letter-spacing="4" fill="#aaa">KRISHN4W / ANDROID WORKSPACE</text><text x="48" y="150" font-size="96" font-weight="750" letter-spacing="9">YROP</text><text x="55" y="201" font-size="32" font-weight="500">Your files. Your workspace.</text><text x="56" y="243" font-size="19" fill="#b9b9b9">Read, create, edit and organize. Offline.</text></g>
+<g fill="url(#shade)" stroke="#717171" stroke-width="1.5"><rect x="746" y="48" width="186" height="104" rx="19"/><rect x="947" y="48" width="186" height="104" rx="19"/><rect x="746" y="168" width="186" height="104" rx="19"/><rect x="947" y="168" width="186" height="104" rx="19"/></g>
+<g fill="none" stroke="#eee" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"><rect x="766" y="74" width="39" height="31" rx="5"/><path d="M769 100l11-10 8 7 7-5 7 8"/><circle cx="794" cy="82" r="3"/><path d="M971 72h23l12 12v27h-35z M994 72v13h12 M978 94h20 M978 102h14"/><rect x="768" y="194" width="35" height="35" rx="5"/><path d="M775 204h21 M775 213h21 M775 222h14"/><rect x="969" y="195" width="39" height="31" rx="6"/><path d="M983 202l13 8-13 8z"/></g>
+<g fill="#fff" font-family="system-ui, sans-serif" font-size="15" font-weight="500"><text x="767" y="128">Photo editor</text><text x="971" y="128">PDF reader</text><text x="767" y="248">Quick notes</text><text x="971" y="248">Video player</text></g></svg>

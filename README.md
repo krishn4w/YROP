@@ -1,42 +1,67 @@
-# YROP
+<div align="center">
+  <img src="art/yrop-logo-small.png" width="88" alt="YROP original deck logo" />
+  <br/>
+  <img src="art/workspace.svg" width="100%" alt="YROP — Your files. Your workspace." />
+  <p><strong>Native Android. Offline-first. Made for your everyday files.</strong></p>
+  <p><a href="https://github.com/Krishn4w/YROP/releases">Releases</a> &nbsp;·&nbsp; <a href="#workspace">Workspace</a> &nbsp;·&nbsp; <a href="#on-device">Screenshots</a> &nbsp;·&nbsp; <a href="docs/FEATURES.md">Documentation</a></p>
+  <p><code>Android 10+</code> &nbsp; <code>Java</code> &nbsp; <code>v1.0.0-rc1</code></p>
+</div>
 
-![YROP — Your files, one workspace](art/workspace.svg)
+## One app. Your everyday workspace.
 
-**Your files, one workspace.**
+YROP brings a local file browser, photo studio, PDF reader, office viewers, drawing tools and a media player into one native Android app. The interface is intentionally monochrome: color belongs to your work, not the chrome.
 
-A native Android workspace to read, edit, create, and play. Start in Browse or Recent, open a local file, and pick up where you left off. No account, ads, cloud dependency, or AI features in this build.
+## On device
 
-[Releases](https://github.com/Krishn4w/YROP/releases) · [Feature guide](docs/FEATURES.md) · [Report a bug](https://github.com/Krishn4w/YROP/issues)
+<div align="center">
+<table>
+<tr>
+<td align="center" width="50%"><img src="art/screenshots/home-preview.webp" width="176" alt="YROP home dashboard on an Android phone" /><br/><strong>Workspace</strong><br/>Open, browse and create</td>
+<td align="center" width="50%"><img src="art/screenshots/drawing-preview.webp" width="176" alt="YROP drawing canvas on an Android phone" /><br/><strong>Drawing</strong><br/>A focused canvas and ink palette</td>
+</tr>
+</table>
+<sub>Owner-supplied screenshots from the Android release candidate, resized for the README.</sub>
+</div>
 
-## What you can do
+## Workspace
 
-| Workspace | Start here |
-| --- | --- |
-| **Files** | Browse a folder or opt into shared storage, star files, or return to something from Recent. Open PDFs from Android’s **Open with** menu. |
-| **Photo Studio** | Adjust light and color, crop freeform, work in layers, or turn a freehand lasso selection into a reusable transparent sticker. |
-| **PDF Reader** | Scroll pages continuously, bookmark a page, mark it with your own pen or highlighter settings, and export a separate copy. |
-| **Documents, Sheets & Slides** | Make an editable Word copy, inspect saved workbook values and supported charts, or present a local PPTX. |
-| **Creative tools** | Draw with colored ink, build a collage, play a local video, jot down a Quick Note, or resize and convert with Quick Tools. |
+| **Create & edit** | **Read & organize** |
+| :--- | :--- |
+| **Photo editor** — crop, adjust, filter, layers, lasso and stickers | **PDF reader** — continuous pages, bookmarks, pen and highlighter |
+| **Documents** — local drafts, formatting, DOCX and PDF export | **Spreadsheets** — saved values, worksheets and supported charts |
+| **Drawing** — freehand ink, shapes, diagrams, PNG and SVG export | **Slides** — PPTX preview and presentation mode |
+| **Collage** — layouts, photo slots and frame controls | **Video player** — local playback, speed and fullscreen |
+| **Quick Notes** — write, search and export notes locally | **Files** — browse, search the current folder, favorites and recent files |
+| **Quick Tools** — image resize and document conversions | **Privacy** — choose a folder or grant optional shared-storage access |
 
-YROP keeps the chrome black and white and leaves color to the work: your photo, pen, highlighter, or slide. Editing and exports run locally.
+Read the [complete feature and limitations guide](docs/FEATURES.md) for details on supported formats and exports.
 
-## Android prerelease
+## Android release
 
 | | |
-| --- | --- |
-| Version | 1.0.0-rc1 |
-| Minimum Android | Android 10 |
-| Package | `com.krishn4w.yrop` |
-| Status | Owner-tested release candidate; publication pending |
+| :--- | :--- |
+| Release candidate | `1.0.0-rc1` |
+| Minimum Android | Android 10 (API 29) |
+| Application ID | `com.krishn4w.yrop` |
+| Testing | Owner-confirmed physical-device smoke test |
+| Availability | Signed APK upload pending |
 
-The source tree, original artwork, screenshots and signed APK are awaiting upload. When available, the signed APK and its SHA-256 checksum will be in [Releases](https://github.com/Krishn4w/YROP/releases). The GitHub-generated source ZIP is not an installer.
+**[View GitHub Releases](https://github.com/Krishn4w/YROP/releases)**
 
-## What this candidate doesn’t do
+The APK and matching SHA-256 file will be available under release assets after publication. The GitHub-generated source archive is not an Android installer. The complete Android source tree is also awaiting upload.
 
-- Office previews are not a pixel-perfect Office renderer. Sheets are read-only and use saved values; they do not recalculate formulas. Editable DOCX copies do not preserve all tables and images.
-- Annotated PDF export produces image-based pages. Editable PDF-to-Word depends on available text and the Android version; there is no OCR.
-- Video playback uses compatible local files and device codecs. No streaming or picture-in-picture in this build.
+## Built around local files
 
-## About the project
+No account required for the included tools. No AI dependency. Opening a file does not change the original; exporting writes to a chosen destination. Office previews are not full-fidelity Office editors, spreadsheet recalculation is not included, and annotated PDF exports are image-based.
 
-I’m **Yash Raj** ([Krishn4w](https://github.com/Krishn4w)). I built YROP because opening, annotating, and exporting a file on my phone shouldn’t mean bouncing between apps. If something breaks, please include your Android version, the file format, and the steps to reproduce it. Use a sample file without personal data.
+## Developer
+
+**Yash Raj · [@Krishn4w](https://github.com/Krishn4w)**
+
+Built for the idea that reading, editing, creating and organizing files on a phone should feel like one continuous workflow.
+
+Found an issue? [Report it here](https://github.com/Krishn4w/YROP/issues) with your Android version, file format and reproduction steps. Please use sample files without personal information.
+
+---
+
+<div align="center"><sub>YROP · Native Android workspace by Krishn4w</sub></div>
